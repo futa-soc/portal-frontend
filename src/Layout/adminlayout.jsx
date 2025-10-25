@@ -1,4 +1,4 @@
-import NavBar from "../Component/NavBar";
+import NavBar from "../Component/navBar";
 import SideBar from "../Component/sideBar";
 import React from "react";
 
