@@ -6,11 +6,11 @@ import AdminLayout from './Layout/adminlayout'
 function App() {
   return (
     <div>
-      <AdminLayout>
+      {/* <AdminLayout> */}
         <Routes>
-          <Route path="/dashboard" element={<DashBoard />} />
+          <Route path="/" element={<DashBoard />} />
         </Routes>
-      </AdminLayout>
+      {/* </AdminLayout> */}
     </div>
   );
 }

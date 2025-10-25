@@ -8,7 +8,7 @@ import { MdOutlineCreditCard } from "react-icons/md";
 
 export default function SideBar() {
   const navItem = [
-    { name: "Dashboard", to: '/dashboard', icon: <RxDashboard /> },
+    { name: "Dashboard", to: '/', icon: <RxDashboard /> },
     { name: "Voting", to: '/voting', icon: <FaVoteYea /> },
     { name: "Payment", to: '/payment', icon: <MdOutlineCreditCard /> },
     { name: "News", to: '/news', icon: <BsNewspaper /> },
