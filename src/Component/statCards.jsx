@@ -77,7 +77,7 @@ export function PaymentStatusStatCard() {
               width: `${progress}%`,
               background: "#28a745",
               height: "100%",
-              transition: "width 0.5s",
+              transition: "width 0.5s", 
             }}
           />
         </div>

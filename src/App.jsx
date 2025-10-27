@@ -1,7 +1,8 @@
 import React from "react";
 import { BrowserRouter, Route, Router, Routes } from 'react-router-dom'
 import DashBoard from './Pages/dashboard'
-import AdminLayout from './Layout/adminlayout'
+import AdminLayout from './Layout/adminlayout';
+import PaymentDashboard from "./Pages/PaymentDashboard";
 
 function App() {
   return (
@@ -9,6 +10,7 @@ function App() {
       {/* <AdminLayout> */}
         <Routes>
           <Route path="/" element={<DashBoard />} />
+          <Route path="/payment" element={<PaymentDashboard/>} />
         </Routes>
       {/* </AdminLayout> */}
     </div>
