@@ -48,7 +48,7 @@ const fees = [
       </div>
       </div>
       <div className="bg-white h-20 p-4 rounded-lg">
-        <h1 className="font-['Merriweather_Sans'] font-bold text-lg text-[#1F2937]
+        <h1 className="font-['']Merriweather_Sans font-bold text-lg text-[#1F2937]
 ">Payment Progress</h1>
         <div className="h-2 bg-gray-100 rounded-sm mt-2"><div className="bg-[#6A0DAD] h-full w-[70%] rounded-l-sm"></div></div>
       </div>
