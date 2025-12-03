@@ -17,4 +17,9 @@ export default defineConfig({
       plugins: [tailwindcss()],
     },
   },
+  server: {
+    proxy: {
+      "/users": "https://soc-9xc7.onrender.com",
+    },
+  },
 })
