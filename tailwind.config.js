@@ -8,6 +8,7 @@ export default {
     extend: {
        fontFamily: {
         merriweather: ['"Merriweather Sans"', 'sans-serif'],
+        inter:['"Inter Tight"', 'sans-serif']
       },
     },
   },
